@@ -35,16 +35,16 @@ export BIQ_SOLANA_KEYPAIR=~/.config/solana/id.json   # path to your keypair file
 npm run demo -- --pay brief   # the paid call: $0.01 USDC on Solana
 ```
 
-The paid call prints its settlement transaction, then the brief (real output from 2026-12-01):
+The paid call prints its settlement transaction, then the brief (real output from a fresh clone, 2026-12-01):
 
 ```
 agent wallet 6wwcSGHpPouSuouu6Mk5h8ANGYP5Lx4LTSzWUyPyiUDu
-[x402] BIQ_MARKET_BRIEF: paid $0.01 USDC on Solana | tx qyHbpnpJ787iNLAJ2ZKGrsEyc8e6BAFmUpdhEBJURQ2FxtjLc1Cp9tAz1d1vc2iXzqRkxqgKBafX4HtgLbwQaz4 | https://solscan.io/tx/qyHbpnpJ787iNLAJ2ZKGrsEyc8e6BAFmUpdhEBJURQ2FxtjLc1Cp9tAz1d1vc2iXzqRkxqgKBafX4HtgLbwQaz4
-Market brief, as of 2026-12-01T15:40:41.910Z
-  BTC  $ 60,837.56  24h  +3.01%  7d  +1.48%
+[x402] BIQ_MARKET_BRIEF: paid $0.01 USDC on Solana | tx 5GLNJjf8UZFrKKeQi3U6LZRXihksTYKYDwNpWUKmPqrm6jRscA8qHJEJH7XHasiseg4HBGdQxCS4p5xYSUD9yvxe | https://solscan.io/tx/5GLNJjf8UZFrKKeQi3U6LZRXihksTYKYDwNpWUKmPqrm6jRscA8qHJEJH7XHasiseg4HBGdQxCS4p5xYSUD9yvxe
+Market brief, as of 2026-12-01T15:44:32.805Z
+  BTC  $ 60,858.69  24h  +3.05%  7d  +1.52%
   ETH  $  1,695.56  24h  +3.55%  7d  +0.89%
-  SOL  $     73.09  24h  +3.45%  7d  +4.99%
-  XRP  $    0.9515  24h  +2.03%  7d  +3.04%
+  SOL  $     73.15  24h  +3.53%  7d  +5.07%
+  XRP  $    0.9522  24h  +2.10%  7d  +3.11%
 ```
 
 Node may print `bigint: Failed to load bindings, pure JS will be used`. That comes from a dependency of
@@ -169,6 +169,7 @@ confirmed on Solana mainnet with the USDC moving to Blockchain IQ's account `A4j
 | `BIQ_MARKET_BRIEF` (pre-swap) | $0.01 | [4ZDdEBwb…MgnNMZ](https://solscan.io/tx/4ZDdEBwbHgCpi28Yj8kR1Fsi5pPwK9p6J5wDPJyjSUxr7XmMjrs6XxXXrvPDqEVYq8VrQr4tK56kUnNMMUgMnNMZ) |
 | `BIQ_TRADE_GATE` (pre-swap) | $0.05 | [337jh2yb…zkkddf](https://solscan.io/tx/337jh2ybgExiakPKpwddnhYfDsbypak6YxJT3fCgkWcs9cZD77zUFfCVZ2tijgTuPAx4zMNHq9CbWdF1mzZkkddf) |
 | `BIQ_NETWORK_ACTIVITY` | $0.03 | [BqHbiMiY…YpPpwv](https://solscan.io/tx/BqHbiMiYRpjU126Uvt9BJtRWtDuueLUepntF3WoRodeN21aXR1otHrvLVxqZHTcmNhcrrWREodkVHSE64YpPpwv) |
+| `BIQ_MARKET_BRIEF` (fresh clone, README steps) | $0.01 | [5GLNJjf8…D9yvxe](https://solscan.io/tx/5GLNJjf8UZFrKKeQi3U6LZRXihksTYKYDwNpWUKmPqrm6jRscA8qHJEJH7XHasiseg4HBGdQxCS4p5xYSUD9yvxe) |
 | `BIQ_X402_SELLER_CHECK` | $0.05 | [3Lkian8n…eZ93Fo](https://solscan.io/tx/3Lkian8nSFTNbHjjHGwsLQq7rG7Cv7EX8CoQXsEEMGdqpjwYVsRjfjjGEEXNFEyohhw56W6QBD5i4KEWeKeZ93Fo) |
 
 ## Notes
